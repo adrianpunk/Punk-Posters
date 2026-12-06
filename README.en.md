@@ -116,17 +116,21 @@ Style IDs remain the same in both language modes. Localized names and use-case d
 | Black-and-Red Silhouette | `black-red-silhouette` | Tool tutorials, AI workflows, finance, speed, cinema, and direct metaphors |
 | Avant-Retro Architecture Poster | `avant-retro-architecture-poster` | Architecture, landmarks, cities, travel, exhibitions, and spatial culture |
 | Retro Ink Dot-Matrix Metaphor | `retro-ink-dot-matrix-metaphor` | AI, technology, systems, research, and abstract ideas with a retro print metaphor |
+| Retro Ink Dot-Matrix Metaphor (Text-Free) | `retro-ink-dot-matrix-metaphor-text-free` | Text-free illustration. A single black dot-matrix motif on warm gray paper. |
 | Black Mid-Century Modernist Cover | `black-midcentury-modernist-cover` | Premium retro scenes, products, people, architecture, and concepts |
 | Silver Foil Blue Minimal | `silver-foil-blue-minimal` | Growth paths, methods, business systems, AI tools, and abstract ideas |
 | Color Neo-Constructivist Megastructure Poster | `color-neo-constructivist-megastructure-poster` | Events, sports, product launches, cities, technology, and high-impact social covers |
 | Retro Japanese Sci-Fi Anime Cover | `retro-japanese-sci-fi-anime-cover` | AI, technology, systems, psychology, social conflict, and methodology |
 | French Minimal Ink Poster | `french-minimal-ink-poster` | Quiet editorial essays, AI, technology, relationships, social systems, and abstract ideas |
+| French Minimal Ink Poster (Text-Free) | `french-minimal-ink-poster-text-free` | Text-free illustration. Ivory paper, dry ink and a small accent. |
 | Brand Collaboration Connection | `brand-collaboration-connection` | Brand partnerships, tool integrations, workflow automation, product tutorials, and enterprise connections |
 | Anthropic Research Style | `anthropic-research-style` | AI, research, knowledge, systems, and design topics needing a quiet editorial cover |
+| Anthropic Research Style (Text-Free) | `anthropic-research-style-text-free` | Text-free illustration. Early Claude spot illustrations in one clay, blue or green accent with black and white. |
 | Kimi Style | `kimi-stlye` | AI, research, products, materials, systems, and creative projects needing an archival tabletop view |
 | Minimal Light Tech | `minimal-light-tech` | Light-tech, tools, products, and tutorials with clean white space and a gradient anchor |
 | Classical Oil Painting Minimal Metaphor | `classical-oil-minimal-metaphor` | Text-free Old Master oil-painting collage, pure white space, and one poetic visual metaphor |
 | Minimal Visual Metaphor | `minimal-visual-metaphor` | Business technology, AI, products, organizations, workflows, and system change |
+| Minimal Visual Metaphor (Text-Free) | `minimal-visual-metaphor-text-free` | Text-free illustration. Graphite sculpture and frosted green glass. |
 
 ### Style examples
 
@@ -160,6 +164,14 @@ Style IDs remain the same in both language modes. Localized names and use-case d
 | Minimal Light Tech | Classical Oil Painting Minimal Metaphor | |
 
 The classical oil-painting example is a user-provided style reference, not a generated validation sample. Use fresh subjects and keep all key elements inside white margins.
+
+### Text-free samples
+
+| French Minimal Ink Poster | Anthropic Research Style |
+| --- | --- |
+| ![French Minimal Ink Poster](./screenshots/punk-cover-styles/french-minimal-ink-poster-text-free.png) | ![Anthropic Research Style](./screenshots/punk-cover-styles/anthropic-research-style-text-free.png) |
+| Minimal Visual Metaphor | Retro Ink Dot-Matrix Metaphor |
+| ![Minimal Visual Metaphor](./screenshots/punk-cover-styles/minimal-visual-metaphor-text-free.png) | ![Retro Ink Dot-Matrix Metaphor](./screenshots/punk-cover-styles/retro-ink-dot-matrix-metaphor-text-free.png) |
 
 ## punk-ip-video-cover
 

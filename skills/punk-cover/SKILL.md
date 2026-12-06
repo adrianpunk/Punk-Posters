@@ -33,6 +33,8 @@ When the selected style metadata declares `text_policy: none`, its no-text rule 
 
 Accept `古典油画 · 极简视觉隐喻`, `Classical Oil Painting Minimal Metaphor`, its style ID, or a complete matching classical-oil-painting/pure-white/text-free metaphor brief as explicit selection. Read its `META.md` and `STYLE.md`. For this explicitly selected style only, if neither platform nor ratio is supplied, use its default requested ratio `5:2` without a platform question, then apply the existing ratio-resolution/disclosure rules. Explicit platform, ratio, or dimensions take precedence. Article-only input without a selected style keeps the usual confirmation gate.
 
+Resolve a named style plus 纯图版, 无字版, image-only, or text-free to its catalogued `-text-free` variant when available. The unsuffixed style name keeps its original treatment. Follow the selected variant’s own visual composition and omit every typography field.
+
 ## Resources
 
 - Read `references/style-catalog.md` to list or choose cover styles.
