@@ -35,6 +35,8 @@ Accept `古典油画 · 极简视觉隐喻`, `Classical Oil Painting Minimal Met
 
 Resolve a named style plus 纯图版, 无字版, image-only, or text-free to its catalogued `-text-free` variant when available. The unsuffixed style name keeps its original treatment. Follow the selected variant’s own visual composition and omit every typography field.
 
+For `literary-painterly-realism` (文学写实油画), use its META.md and STYLE.md, choose the format autonomously when unspecified, and generate the original wordless cover directly once an article or title is available. Do not display the prompt or analysis.
+
 ## Resources
 
 - Read `references/style-catalog.md` to list or choose cover styles.

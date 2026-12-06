@@ -131,8 +131,9 @@ Use $punk-cover to create prompt-only output for this X cover, style 黑白灰�
 | kimi风格 | `kimi-stlye` | AI、研究、产品、材料和创意项目的俯视档案桌封面 |
 | 极简轻科技 | `minimal-light-tech` | 科技产品、工具教程、品牌概念和轻科技主题的纯白留白封面 |
 | 古典油画 · 极简视觉隐喻 | `classical-oil-minimal-metaphor` | 纯白背景、彩色古典油画剪裁、单一巧妙隐喻；无任何文字，默认请求比例 5:2 |
+| 文学写实油画 | `literary-painterly-realism` | [指定样图 · 窗边书桌](./screenshots/punk-cover-styles/literary-painterly-realism.png) |
 | 极简视觉隐喻风 | `minimal-visual-metaphor` | AI、商业科技、产品、组织和系统变化的极简实体隐喻封面 |
-| 极简视觉隐喻风 · 纯图版 | `minimal-visual-metaphor-text-free` | 暖白背景、石墨黑哑光器件和一处半透墨绿磨砂玻璃。用一个可观察的物理动作表达变化，保留接触阴影及材料质感。 |
+| 极简视觉隐喻风 · 纯图版 | `minimal-visual-metaphor-text-free` | 明亮的暖白纸底与自然柔光。让低饱和浅绿主要显在玻璃切边和叠层，保留透过玻璃可见的物体；用石墨灰的细线、小面积哑光金属和柔和接触阴影表现尺度与材质。 |
 
 ### 风格样例
 

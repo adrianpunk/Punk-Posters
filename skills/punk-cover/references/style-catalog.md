@@ -13,6 +13,7 @@ style atom.
 | Style | Style ID | Metadata | Style | Best For |
 | --- | --- | --- | --- | --- |
 | 古典油画 · 极简视觉隐喻 | `classical-oil-minimal-metaphor` | `styles/classical-oil-minimal-metaphor/META.md` | `styles/classical-oil-minimal-metaphor/STYLE.md` | Purely visual editorial covers translating contemporary ideas into one poetic Old Master oil-painting collage on pure white, without text. |
+| 文学写实油画 | `literary-painterly-realism` | `styles/literary-painterly-realism/META.md` | `styles/literary-painterly-realism/STYLE.md` | Original wordless fine-art covers, natural light and understated oil texture. |
 | 黑白极简概念 | `black-white-minimal-concept` | `styles/black-white-minimal-concept/META.md` | `styles/black-white-minimal-concept/STYLE.md` | Abstract, editorial, philosophical, strategic, restrained covers with strong typography and visual metaphor. |
 | 黑白复古蚀刻版画封面 | `black-white-etching-editorial-cover` | `styles/black-white-etching-editorial-cover/META.md` | `styles/black-white-etching-editorial-cover/STYLE.md` | Monochrome engraving, etching, antique scientific-illustration, surreal editorial, and philosophical covers built around one strong metaphor. |
 | 语义转译极简 | `semantic-minimal-translation` | `styles/semantic-minimal-translation/META.md` | `styles/semantic-minimal-translation/STYLE.md` | One word, short phrase, slogan, or concept that needs a clever minimal visual translation. |
@@ -90,9 +91,10 @@ style atom.
 | `anthropic-research-style-text-free` | Anthropic Research Style (Text-Free) | 参考 Claude 早期手绘插图。每张只用黑、白和一种彩色。陶土橙、官方蓝、官方绿各自独立使用。可选彩色满底配黑白图形，或黑底、白底叠加同一种彩色。 |
 | `kimi-stlye` | Kimi Style | AI、研究、产品、材料、系统和创意项目的俯视档案桌。 |
 | `classical-oil-minimal-metaphor` | Classical Oil Painting Minimal Metaphor | 纯白留白、彩色古典油画、单一巧妙隐喻的无字概念封面。 |
+| `literary-painterly-realism` | Literary Painterly Realism | 文学随笔、生活经验与沉静的叙事封面。 |
 | `minimal-light-tech` | Minimal Light Tech | 轻科技、工具、产品和教程的纯白留白与渐变锚点。 |
 | `minimal-visual-metaphor` | Minimal Visual Metaphor | 商业科技、AI、产品、组织、工作流和系统变化。 |
-| `minimal-visual-metaphor-text-free` | Minimal Visual Metaphor (Text-Free) | 暖白背景、石墨黑哑光器件和一处半透墨绿磨砂玻璃。用一个可观察的物理动作表达变化，保留接触阴影及材料质感。 |
+| `minimal-visual-metaphor-text-free` | Minimal Visual Metaphor (Text-Free) | 明亮的暖白纸底与自然柔光。让低饱和浅绿主要显在玻璃切边和叠层，保留透过玻璃可见的物体；用石墨灰的细线、小面积哑光金属和柔和接触阴影表现尺度与材质。 |
 
 ## Non-Cover Style Atoms
 

@@ -129,6 +129,7 @@ Style IDs remain the same in both language modes. Localized names and use-case d
 | Kimi Style | `kimi-stlye` | AI, research, products, materials, systems, and creative projects needing an archival tabletop view |
 | Minimal Light Tech | `minimal-light-tech` | Light-tech, tools, products, and tutorials with clean white space and a gradient anchor |
 | Classical Oil Painting Minimal Metaphor | `classical-oil-minimal-metaphor` | Text-free Old Master oil-painting collage, pure white space, and one poetic visual metaphor |
+| Literary Painterly Realism | `literary-painterly-realism` | [Selected visual reference · Desk by the window](./screenshots/punk-cover-styles/literary-painterly-realism.png) |
 | Minimal Visual Metaphor | `minimal-visual-metaphor` | Business technology, AI, products, organizations, workflows, and system change |
 | Minimal Visual Metaphor (Text-Free) | `minimal-visual-metaphor-text-free` | Text-free illustration. Graphite sculpture and frosted green glass. |
 
