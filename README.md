@@ -45,6 +45,8 @@ Use $punk-ip-video-cover ...
 
 `punk-cover` supports the same global platform set in English mode. If a requested ratio is not supported by the image tool, it states that only the closest supported ratio can be generated and uses it automatically. For example, X `5:2` and WeChat public account `2.35:1` both resolve to `21:9`.
 
+X 封面默认交付 **5:2**（例如 2000 × 800）。按手机信息流居中裁成 **2:1** 预览，标题、人物面部、标志等关键信息放在横向 **15%–85%**、纵向 **10%–80%** 以内。这个预览比例来自手机文章卡片实测，不同客户端可能有差异。
+
 ### 使用示例
 
 只给文章内容：

@@ -43,6 +43,8 @@ The available platform choices include Xiaohongshu, WeChat public accounts, X, I
 
 The current image-generation tool supports only `1:1`, `2:3`, `3:2`, `4:3`, `3:4`, `9:16`, `16:9`, and `21:9`. When a platform or custom requested ratio is unsupported, the Skill clearly states that only the closest ratio can be generated and uses the closest supported ratio automatically. X `5:2` and WeChat public account `2.35:1` both use `21:9`. This describes an image-tool limitation and does not claim compliance with any platform's cover-size standard.
 
+X covers default to a **5:2** publishing file (for example, 2000 × 800). Preview a centered **2:1** crop for mobile. Keep titles, faces, logos and other essential details within **15–85%** of the width and **10–80%** of the height. The preview approximates an observed mobile Article card and may vary by client.
+
 ### Usage examples
 
 Article-only input:
