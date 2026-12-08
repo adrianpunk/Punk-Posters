@@ -133,3 +133,19 @@ These reusable style atoms exist in `styles/`, but are not part of the default `
 - For events, sports, launches, city-scale topics, or covers needing maximum first-glance impact, prefer `彩色新构成主义巨构海报`.
 
 - For text-free philosophical, cultural, or contemporary-idea covers with classical oil-painting cutouts and one poetic relationship, prefer `古典油画 · 极简视觉隐喻`.
+
+## 纯图封面 / Text-free covers
+
+| 风格 | Style ID | 纯图调用方式 |
+| --- | --- | --- |
+| 古典油画 · 极简视觉隐喻 | `classical-oil-minimal-metaphor` | 风格默认无字 |
+| 文学写实油画 | `literary-painterly-realism` | 风格默认无字 |
+| 法式极简墨线海报 · 纯图版 | `french-minimal-ink-poster-text-free` | 独立纯图版 |
+| Anthropic Research 风格 · 纯图版 | `anthropic-research-style-text-free` | 独立纯图版 |
+| 极简视觉隐喻风 · 纯图版 | `minimal-visual-metaphor-text-free` | 独立纯图版 |
+| 复古油墨点阵隐喻 · 纯图版 | `retro-ink-dot-matrix-metaphor-text-free` | 独立纯图版 |
+| 黑白复古蚀刻版画封面 | `black-white-etching-editorial-cover` | 输出模式＝纯图 |
+| 极简轻科技 | `minimal-light-tech` | 画面文字＝无文字 |
+| 立体纸雕概念海报 | `layered-paper-cut-concept-poster` | 文字模式＝无文字 |
+| 纸面击凸压凹封面 | `paper-emboss-deboss-cover` | 文字模式＝无文字 |
+| 科研期刊概念 | `research-journal-concept` | 文字需求＝不要文字 |

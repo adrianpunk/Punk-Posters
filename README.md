@@ -168,7 +168,11 @@ Use $punk-cover to create prompt-only output for this X cover, style 黑白灰�
 
 古典油画示例为用户提供的风格参考图，不是生成验收样张；新图需重新构思人物与动作，并保证关键主体完整、四周留白。
 
-### 四款纯图版
+### 纯图封面
+
+默认无字的风格有 **古典油画 · 极简视觉隐喻** 和 **文学写实油画**。黑白复古蚀刻版画封面、立体纸雕概念海报、纸面击凸压凹封面、科研期刊概念和极简轻科技也可直接指定「无文字」。[查看完整纯图目录与调用方式](./skills/punk-cover/references/style-catalog.md#纯图封面--text-free-covers)
+
+下列四张是独立纯图版的示例。
 
 | 法式极简墨线海报 | Anthropic Research 风格 |
 | --- | --- |

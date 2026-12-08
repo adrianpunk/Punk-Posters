@@ -1,5 +1,7 @@
 # Punk Cover Prompt Blueprint
 
+For a native no-text mode selected through the text-free cover index, omit title hierarchy, labels, subtitles and all typography from the prompt. Use the article title only to derive the visual concept.
+
 This blueprint defines the complete cover-prompt shape used by `punk-cover`.
 
 `styles/{style-id}/STYLE.md` is a reusable visual style atom. This blueprint is the cover shape. The final `prompts/01-cover.md` must compile the selected style atom into this cover shape and read like one complete image-generation prompt.

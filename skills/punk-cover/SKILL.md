@@ -33,7 +33,7 @@ When the selected style metadata declares `text_policy: none`, its no-text rule 
 
 Accept `古典油画 · 极简视觉隐喻`, `Classical Oil Painting Minimal Metaphor`, its style ID, or a complete matching classical-oil-painting/pure-white/text-free metaphor brief as explicit selection. Read its `META.md` and `STYLE.md`. For this explicitly selected style only, if neither platform nor ratio is supplied, use its default requested ratio `5:2` without a platform question, then apply the existing ratio-resolution/disclosure rules. Explicit platform, ratio, or dimensions take precedence. Article-only input without a selected style keeps the usual confirmation gate.
 
-Resolve a named style plus 纯图版, 无字版, image-only, or text-free to its catalogued `-text-free` variant when available. The unsuffixed style name keeps its original treatment. Follow the selected variant’s own visual composition and omit every typography field.
+For a request for 纯图, 纯图版, 无字, 无文字, image-only or text-free, consult the text-free cover index in `references/style-catalog.md`. List all indexed entries when asked for the full selection. For a named style, use its wordless default, its dedicated variant, or its documented native no-text setting as listed. In all three cases the article title guides composition only. Omit visible typography and generic title requirements from the compiled prompt. Keep each style’s usual text behavior for requests that do not select a wordless output.
 
 For `literary-painterly-realism` (文学写实油画), use its META.md and STYLE.md, choose the format autonomously when unspecified, and generate the original wordless cover directly once an article or title is available. Do not display the prompt or analysis.
 

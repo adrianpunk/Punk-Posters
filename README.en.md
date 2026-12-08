@@ -166,7 +166,9 @@ Style IDs remain the same in both language modes. Localized names and use-case d
 
 The classical oil-painting example is a user-provided style reference, not a generated validation sample. Use fresh subjects and keep all key elements inside white margins.
 
-### Text-free samples
+### Text-free covers
+
+Classical Oil Painting Minimal Metaphor and Literary Painterly Realism are wordless by default. Five other styles have a native no-text setting. The gallery below shows the four dedicated text-free variants. [See all styles and their settings](./skills/punk-cover/references/style-catalog.md#纯图封面--text-free-covers)
 
 | French Minimal Ink Poster | Anthropic Research Style |
 | --- | --- |
