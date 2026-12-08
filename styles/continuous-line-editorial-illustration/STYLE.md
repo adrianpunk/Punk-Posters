@@ -18,6 +18,8 @@
 
 按图形结构选择画幅。用户指定平台或比例时沿用该要求，X 封面按手机安全区检查关键端点。生成前检查删掉一笔是否仍能读懂、换篇文章是否也同样成立，并据此精简或重构。只展示最终图片，省略分析、方案与提示词。
 
+X 发布时，星标、耳机、连线和构成图形的字母都在 5:2 画布横向 15%–85%、纵向 10%–80% 内。整组等比缩放后居中检查 2:1 裁切。[发布样图](../../screenshots/x-mobile-safe-area/gemini-hello-x-5x2.png) · [安全区示意](../../screenshots/x-mobile-safe-area/gemini-hello-guides.png) · [手机预览](../../screenshots/x-mobile-safe-area/gemini-hello-mobile-preview.png)。
+
 ## English style anchor
 
 Minimalist conceptual editorial illustration, elegant continuous single-line drawing, refined black monoline artwork on a pure white background, smooth organic curves, consistent stroke weight, rounded line caps, subtle natural hand-drawn character, sophisticated vector-like precision, clever visual metaphor, seamless transformation between visual symbols, generous negative space, single visual focus, restrained visual language, intelligent visual storytelling, contemporary premium brand identity, clean flat 2D design, monochromatic aesthetic, optional minimal semantic color accent, original composition, timeless simplicity.

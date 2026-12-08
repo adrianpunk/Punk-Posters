@@ -57,6 +57,8 @@ For X covers, including X Articles, default to a true 5:2 publishing file (for e
 
 Use a centered 2:1 crop as the mobile feed preview. This approximates an observed X Article feed card. The actual crop can vary by client. On a 2000 × 800 master it shows x=200–1800. Keep complete titles, faces, logos and meaningful endpoints within x=300–1700 and y=80–640 (15–85% of width and 10–80% of height). Let background or expendable decoration extend into the margins. Inspect both the full master and a centered mobile crop before delivery. Keep guides on a separate proof.
 
+For continuous-line artwork, check the entire meaningful contour, including both endpoints and any letters formed by the stroke. If a detail falls outside the safe area, scale and reposition the artwork together on the same background before exporting. Keep the original style reference unchanged.
+
 ## Workflow
 
 1. Analyze the source material:

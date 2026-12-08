@@ -47,6 +47,8 @@ Use $punk-ip-video-cover ...
 
 X 封面默认交付 **5:2**（例如 2000 × 800）。按手机信息流居中裁成 **2:1** 预览，标题、人物面部、标志等关键信息放在横向 **15%–85%**、纵向 **10%–80%** 以内。这个预览比例来自手机文章卡片实测，不同客户端可能有差异。
 
+[5:2 发布样图](./screenshots/x-mobile-safe-area/gemini-hello-x-5x2.png) · [安全区示意](./screenshots/x-mobile-safe-area/gemini-hello-guides.png) · [2:1 手机预览](./screenshots/x-mobile-safe-area/gemini-hello-mobile-preview.png)。示意图中，灰色两侧是预览裁掉的部分，绿框内放关键内容。发布文件不带辅助线。
+
 ### 使用示例
 
 只给文章内容：

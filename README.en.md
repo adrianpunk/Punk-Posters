@@ -45,6 +45,8 @@ The current image-generation tool supports only `1:1`, `2:3`, `3:2`, `4:3`, `3:4
 
 X covers default to a **5:2** publishing file (for example, 2000 × 800). Preview a centered **2:1** crop for mobile. Keep titles, faces, logos and other essential details within **15–85%** of the width and **10–80%** of the height. The preview approximates an observed mobile Article card and may vary by client.
 
+[5:2 publishing example](./screenshots/x-mobile-safe-area/gemini-hello-x-5x2.png) · [Safe area guide](./screenshots/x-mobile-safe-area/gemini-hello-guides.png) · [2:1 mobile preview](./screenshots/x-mobile-safe-area/gemini-hello-mobile-preview.png). The shaded sides fall outside the preview. Keep essential details inside the green frame. Publish the clean image.
+
 ### Usage examples
 
 Article-only input:
