@@ -37,6 +37,8 @@ For a request for 纯图, 纯图版, 无字, 无文字, image-only or text-free,
 
 For `literary-painterly-realism` (文学写实油画), use its META.md and STYLE.md, choose the format autonomously when unspecified, and generate the original wordless cover directly once an article or title is available. Do not display the prompt or analysis.
 
+For `continuous-line-editorial-illustration` (极简一笔画概念插画), read its META.md and STYLE.md. Use the article, abstract or title to design one original continuous-line metaphor. When explicitly selected, choose the aspect ratio from the drawing if no platform or dimensions are given. Skip generic title and typography requirements. Allow lettering only when its strokes form part of the illustration, and omit even that for explicitly wordless requests. Preserve the mobile safe area for X. Show only the final image.
+
 ## Resources
 
 - Read `references/style-catalog.md` to list or choose cover styles.

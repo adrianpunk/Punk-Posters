@@ -132,6 +132,7 @@ Use $punk-cover to create prompt-only output for this X cover, style 黑白灰�
 | 极简轻科技 | `minimal-light-tech` | 科技产品、工具教程、品牌概念和轻科技主题的纯白留白封面 |
 | 古典油画 · 极简视觉隐喻 | `classical-oil-minimal-metaphor` | 纯白背景、彩色古典油画剪裁、单一巧妙隐喻；无任何文字，默认请求比例 5:2 |
 | 文学写实油画 | `literary-painterly-realism` | [指定样图 · 窗边书桌](./screenshots/punk-cover-styles/literary-painterly-realism.png) |
+| 极简一笔画概念插画 | `continuous-line-editorial-illustration` | [指定样图 · 谷歌学英语](./screenshots/punk-cover-styles/continuous-line-editorial-illustration.png) |
 | 极简视觉隐喻风 | `minimal-visual-metaphor` | AI、商业科技、产品、组织和系统变化的极简实体隐喻封面 |
 | 极简视觉隐喻风 · 纯图版 | `minimal-visual-metaphor-text-free` | 明亮的暖白纸底与自然柔光。让低饱和浅绿主要显在玻璃切边和叠层，保留透过玻璃可见的物体；用石墨灰的细线、小面积哑光金属和柔和接触阴影表现尺度与材质。 |
 
@@ -163,14 +164,14 @@ Use $punk-cover to create prompt-only output for this X cover, style 黑白灰�
 | 复古日本科幻动画 | 法式极简墨线海报 | 品牌协同连接 |
 | ![Anthropic Research 风格](./screenshots/punk-cover-styles/anthropic-research-style.png) | ![kimi风格](./screenshots/punk-cover-styles/kimi-stlye.png) | ![极简视觉隐喻风](./screenshots/punk-cover-styles/minimal-visual-metaphor.png) |
 | Anthropic Research 风格 | kimi风格 | 极简视觉隐喻风 |
-| ![极简轻科技](./screenshots/punk-cover-styles/minimal-light-tech.png) | ![古典油画 · 极简视觉隐喻](./screenshots/punk-cover-styles/classical-oil-minimal-metaphor.png) | |
-| 极简轻科技 | 古典油画 · 极简视觉隐喻 | |
+| ![极简轻科技](./screenshots/punk-cover-styles/minimal-light-tech.png) | ![古典油画 · 极简视觉隐喻](./screenshots/punk-cover-styles/classical-oil-minimal-metaphor.png) | ![极简一笔画概念插画](./screenshots/punk-cover-styles/continuous-line-editorial-illustration.png) |
+| 极简轻科技 | 古典油画 · 极简视觉隐喻 | 极简一笔画概念插画 |
 
 古典油画示例为用户提供的风格参考图，不是生成验收样张；新图需重新构思人物与动作，并保证关键主体完整、四周留白。
 
 ### 纯图封面
 
-默认无字的风格有 **古典油画 · 极简视觉隐喻** 和 **文学写实油画**。黑白复古蚀刻版画封面、立体纸雕概念海报、纸面击凸压凹封面、科研期刊概念和极简轻科技也可直接指定「无文字」。[查看完整纯图目录与调用方式](./skills/punk-cover/references/style-catalog.md#纯图封面--text-free-covers)
+默认无字的风格有 **古典油画 · 极简视觉隐喻**、**文学写实油画** 和 **极简一笔画概念插画**。一笔画样图中的 hello 是耳机线的一部分，明确要求无字时也省去这类字母。黑白复古蚀刻版画封面、立体纸雕概念海报、纸面击凸压凹封面、科研期刊概念和极简轻科技也可直接指定「无文字」。[查看完整纯图目录与调用方式](./skills/punk-cover/references/style-catalog.md#纯图封面--text-free-covers)
 
 下列四张是独立纯图版的示例。
 

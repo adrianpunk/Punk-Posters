@@ -130,6 +130,7 @@ Style IDs remain the same in both language modes. Localized names and use-case d
 | Minimal Light Tech | `minimal-light-tech` | Light-tech, tools, products, and tutorials with clean white space and a gradient anchor |
 | Classical Oil Painting Minimal Metaphor | `classical-oil-minimal-metaphor` | Text-free Old Master oil-painting collage, pure white space, and one poetic visual metaphor |
 | Literary Painterly Realism | `literary-painterly-realism` | [Selected visual reference · Desk by the window](./screenshots/punk-cover-styles/literary-painterly-realism.png) |
+| Continuous Line Editorial Illustration | `continuous-line-editorial-illustration` | [Selected example · Learning English with Gemini](./screenshots/punk-cover-styles/continuous-line-editorial-illustration.png) |
 | Minimal Visual Metaphor | `minimal-visual-metaphor` | Business technology, AI, products, organizations, workflows, and system change |
 | Minimal Visual Metaphor (Text-Free) | `minimal-visual-metaphor-text-free` | Text-free illustration. Graphite sculpture and frosted green glass. |
 
@@ -161,14 +162,14 @@ Style IDs remain the same in both language modes. Localized names and use-case d
 | Retro Japanese Sci-Fi Anime Cover | French Minimal Ink Poster | Brand Collaboration Connection |
 | ![Anthropic Research Style](./screenshots/punk-cover-styles/anthropic-research-style.png) | ![Kimi Style](./screenshots/punk-cover-styles/kimi-stlye.png) | ![Minimal Visual Metaphor](./screenshots/punk-cover-styles/minimal-visual-metaphor.png) |
 | Anthropic Research Style | Kimi Style | Minimal Visual Metaphor |
-| ![Minimal Light Tech](./screenshots/punk-cover-styles/minimal-light-tech.png) | ![Classical Oil Painting Minimal Metaphor](./screenshots/punk-cover-styles/classical-oil-minimal-metaphor.png) | |
-| Minimal Light Tech | Classical Oil Painting Minimal Metaphor | |
+| ![Minimal Light Tech](./screenshots/punk-cover-styles/minimal-light-tech.png) | ![Classical Oil Painting Minimal Metaphor](./screenshots/punk-cover-styles/classical-oil-minimal-metaphor.png) | ![Continuous Line Editorial Illustration](./screenshots/punk-cover-styles/continuous-line-editorial-illustration.png) |
+| Minimal Light Tech | Classical Oil Painting Minimal Metaphor | Continuous Line Editorial Illustration |
 
 The classical oil-painting example is a user-provided style reference, not a generated validation sample. Use fresh subjects and keep all key elements inside white margins.
 
 ### Text-free covers
 
-Classical Oil Painting Minimal Metaphor and Literary Painterly Realism are wordless by default. Five other styles have a native no-text setting. The gallery below shows the four dedicated text-free variants. [See all styles and their settings](./skills/punk-cover/references/style-catalog.md#纯图封面--text-free-covers)
+Classical Oil Painting Minimal Metaphor, Literary Painterly Realism and Continuous Line Editorial Illustration are wordless by default. The line illustration can incorporate a word into its contour unless a text-free image is explicitly requested. Five other styles have a native no-text setting. The gallery below shows the four dedicated text-free variants. [See all styles and their settings](./skills/punk-cover/references/style-catalog.md#纯图封面--text-free-covers)
 
 | French Minimal Ink Poster | Anthropic Research Style |
 | --- | --- |
