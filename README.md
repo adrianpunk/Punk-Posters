@@ -41,13 +41,21 @@ Use $punk-ip-video-cover ...
 
 可选平台包括小红书、微信公众号、X、Instagram、Facebook、LinkedIn、YouTube、TikTok、Pinterest、Snapchat、Reddit、Threads、Bluesky 和 Medium。完整映射见 [`platform-catalog.md`](./skills/punk-cover/references/platform-catalog.md)。
 
-当前生图工具只支持 `1:1`、`2:3`、`3:2`、`4:3`、`3:4`、`9:16`、`16:9`、`21:9`。当平台或自定义请求比例不受支持时，Skill 会明确说明“只能生成最接近的比例”，自动使用最近的支持比例：X 的 `5:2` 和微信公众号的 `2.35:1` 都使用 `21:9`。这只是生图工具的比例限制，不宣称符合任何平台的封面尺寸标准。
+当前生图工具只支持 `1:1`、`2:3`、`3:2`、`4:3`、`3:4`、`9:16`、`16:9`、`21:9`。当平台或自定义请求比例不受支持时，Skill 会明确说明“只能生成最接近的比例”，自动使用最近的支持比例：X 的 `5:2` 和微信公众号**上半幅**的 `2.35:1` 在生图阶段都使用 `21:9`。这只是生图工具的比例限制，不宣称符合任何平台的封面尺寸标准。
 
-`punk-cover` supports the same global platform set in English mode. If a requested ratio is not supported by the image tool, it states that only the closest supported ratio can be generated and uses it automatically. For example, X `5:2` and WeChat public account `2.35:1` both resolve to `21:9`.
+`punk-cover` supports the same global platform set in English mode. If a requested ratio is not supported by the image tool, it states that only the closest supported ratio can be generated and uses it automatically. For example, X `5:2` and the WeChat wide panel `2.35:1` both resolve to `21:9`.
 
 X 封面默认交付 **5:2**（例如 2000 × 800）。按手机信息流居中裁成 **2:1** 预览，标题、人物面部、标志等关键信息放在横向 **15%–85%**、纵向 **10%–80%** 以内。这个预览比例来自手机文章卡片实测，不同客户端可能有差异。
 
 [5:2 发布样图](./screenshots/x-mobile-safe-area/gemini-hello-x-5x2.png) · [安全区示意](./screenshots/x-mobile-safe-area/gemini-hello-guides.png) · [2:1 手机预览](./screenshots/x-mobile-safe-area/gemini-hello-mobile-preview.png)。示意图中，灰色两侧是预览裁掉的部分，绿框内放关键内容。发布文件不带辅助线。
+
+**微信公众号封面**
+
+默认只交付一张可上传的 **1880 × 1600 母图（2.35:2）**。上半幅是完整的 1880 × 800 横封面。右下角是为转发卡片单独构图的 800 × 800 方封面，左下 1080 × 800 留白。上传同一张图后，横框贴顶，方框贴右下。下图是确认的交付样式。
+
+[![微信公众号封面](./screenshots/wechat-public-account/gemini-master.png)](./screenshots/wechat-public-account/gemini-master.png)
+
+[核对横封面](./screenshots/wechat-public-account/gemini-wide.png) · [核对转发方图](./screenshots/wechat-public-account/gemini-square.png)
 
 ### 使用示例
 
