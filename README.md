@@ -51,11 +51,9 @@ X 封面默认交付 **5:2**（例如 2000 × 800）。按手机信息流居中�
 
 **微信公众号封面**
 
-默认只交付一张可上传的 **1880 × 1600 母图（2.35:2）**。上半幅是完整的 1880 × 800 横封面。右下角是为转发卡片单独构图的 800 × 800 方封面，左下 1080 × 800 留白。上传同一张图后，横框贴顶，方框贴右下。下图是确认的交付样式。
+默认只交付一张可上传的 **1880 × 1600 母图（2.35:2）**。上半幅是完整的 1880 × 800 横封面。右下角是为转发卡片单独构图的 800 × 800 方封面，左下 1080 × 800 留白。成品保持整张，不裁切，也不另外导出横图或方图。下图是确认的交付样式。
 
 [![微信公众号封面](./screenshots/wechat-public-account/gemini-master.png)](./screenshots/wechat-public-account/gemini-master.png)
-
-[核对横封面](./screenshots/wechat-public-account/gemini-wide.png) · [核对转发方图](./screenshots/wechat-public-account/gemini-square.png)
 
 ### 使用示例
 

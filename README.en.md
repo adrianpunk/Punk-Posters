@@ -49,11 +49,9 @@ X covers default to a **5:2** publishing file (for example, 2000 × 800). Previe
 
 **WeChat public account covers**
 
-The default delivery is **one uploadable 1880 × 1600 master (2.35:2)**. The top holds the full 1880 × 800 wide cover. A separately composed 800 × 800 forwarding thumbnail sits at the bottom right. The bottom-left 1080 × 800 area stays blank. In the cover editor, align the wide crop to the top and the square crop to the bottom right.
+The default delivery is **one uploadable 1880 × 1600 master (2.35:2)**. The top holds the full 1880 × 800 wide cover. A separately composed 800 × 800 forwarding thumbnail sits at the bottom right. The bottom-left 1080 × 800 area stays blank. Deliver the canvas intact. Do not crop it or export additional panel images by default.
 
 [![WeChat public account covers](./screenshots/wechat-public-account/gemini-master.png)](./screenshots/wechat-public-account/gemini-master.png)
-
-[Inspect the wide crop](./screenshots/wechat-public-account/gemini-wide.png) · [Inspect the forwarding thumbnail](./screenshots/wechat-public-account/gemini-square.png)
 
 ### Usage examples
 
